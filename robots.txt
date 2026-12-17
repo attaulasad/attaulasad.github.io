@@ -1,4 +1,4 @@
+# Crawling stays allowed on purpose: search engines must fetch the page to see its
+# noindex tag. Blocking them here would keep already-indexed URLs in results.
 User-agent: *
 Allow: /
-
-Sitemap: https://attaulasad.github.io/sitemap.xml
